@@ -1,0 +1,720 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* ======================
+   TOP BAR
+====================== */
+.top-bar {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ======================
+   NAVBAR
+====================== */
+.navbar {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 60px;
+    background: white;
+}
+
+.left-menu,
+.right-menu {
+    display: flex;
+    gap: 25px;
+}
+
+.left-menu a,
+.right-menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.left-menu a:hover,
+.right-menu a:hover {
+    color: gray;
+}
+
+.logo {
+    font-size: 38px;
+    font-weight: bold;
+    font-family: Georgia, serif;
+}
+
+/* ======================
+   HEADER
+====================== */
+.header {
+    height: 85vh;
+
+
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 15%;
+
+    transform: translateY(-50%);
+    color: white;
+}
+
+.sub-title {
+    font-size: 16px;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+.title {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    border: none;
+    background: white;
+    cursor: pointer;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: black;
+    color: white;
+}
+/* ==========================
+   FEATURE SECTION
+========================== */
+
+.feature-section{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    padding: 60px 80px;
+
+    background-color: black; /* nền đen */
+}
+
+.feature-card{
+    width: 320px;
+    text-align: center;
+}
+
+.feature-card img{
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+}
+
+.small-btn{
+    margin-top: -20px;
+    padding: 10px 18px;
+
+    border: none;
+    background: white;
+
+    font-size: 12px;
+    cursor: pointer;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.feature-card h3{
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.feature-card p{
+    margin-top: 10px;
+    color: #555;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* ==========================
+   BLACK INFO BAR
+========================== */
+
+.info-bar{
+    background: black;
+    color: white;
+
+    display: flex;
+    justify-content: space-around;
+
+    padding: 40px 50px;
+}
+
+.info-box{
+    text-align: center;
+}
+
+.info-box h4{
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.info-box p{
+    font-size: 14px;
+    color: #ccc;
+}
+/* ==========================
+   PRODUCT SECTION
+========================== */
+
+.product-section{
+    background: #f7f7f7;
+    padding: 80px;
+    text-align: center;
+}
+
+.section-title{
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.product-menu{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+
+    margin-bottom: 50px;
+}
+
+.product-menu span{
+    font-size: 14px;
+    cursor: pointer;
+    color: #555;
+}
+
+.product-menu span:hover{
+    color: black;
+}
+
+.product-list{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.product-card{
+    width: 320px;
+    background: white;
+    padding-bottom: 20px;
+}
+
+.product-card img{
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.product-card h4{
+    margin-top: 18px;
+    font-size: 16px;
+}
+
+.price{
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.stars{
+    margin-top: 8px;
+    color: gold;
+    font-size: 14px;
+}
+.big-banner{
+    height: 1000px; 
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+.banner-content{
+    position: absolute;
+
+    left: 50%;
+    top: 85%;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 10;
+}
+
+.banner-content h2{
+    font-size: 90px;
+    color: white;
+    line-height: 0.9;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.banner-btn{
+    padding: 16px 32px;
+    border: none;
+
+    background: white;
+    color: black;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+
+    display: block;
+}
+
+.banner-btn:hover{
+    background: black;
+    color: white;
+}
+
+.banner-btn:hover{
+    background: black;
+    color: white;
+}
+/* ==========================
+   LOOKBOOK SECTION
+========================== */
+
+.lookbook-section{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+
+    padding: 90px 80px;
+    background: #f6f6f6;
+}
+
+/* LEFT IMAGE */
+
+.lookbook-left{
+    position: relative;
+}
+
+.lookbook-left img{
+    width: 650px;
+    height: 750px;
+    object-fit: cover;
+}
+
+/* HOTSPOTS */
+
+.dot{
+    position: absolute;
+
+    width: 22px;
+    height: 22px;
+
+    border-radius: 50%;
+    background: white;
+
+    border: 3px solid rgba(255,255,255,0.7);
+}
+
+.dot1{
+    top: 220px;
+    left: 120px;
+}
+
+.dot2{
+    top: 420px;
+    left: 330px;
+}
+
+.dot3{
+    bottom: 80px;
+    right: 120px;
+}
+
+/* RIGHT CARD */
+
+.lookbook-right{
+    display: flex;
+    align-items: center;
+}
+
+.product-box{
+    width: 320px;
+    background: #efefef;
+
+    text-align: center;
+    padding: 40px;
+}
+
+.product-box img{
+    width: 100%;
+    height: 330px;
+    object-fit: contain;
+}
+
+.product-box h4{
+    margin-top: 25px;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.lookbook-price{
+    margin: 18px 0;
+    font-size: 18px;
+}
+
+/* BUTTON */
+
+.add-btn{
+    width: 100%;
+    background: black;
+    color: white;
+
+    padding: 15px;
+    border: none;
+
+    cursor: pointer;
+}
+
+.add-btn:hover{
+    background: #333;
+}
+
+/* DOTS */
+.slider-dots{
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.slider-dots span{
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+
+    display: inline-block;
+}
+
+.slider-dots span:nth-child(1){
+    background: black;
+}
+
+.slider-dots span:nth-child(2),
+.slider-dots span:nth-child(3){
+    background: white;
+    border: 1px solid #ccc;
+}
+/* ==========================
+   QUOTE SECTION
+========================== */
+
+.quote-section{
+    text-align: center;
+    padding: 120px 100px;
+    background: #f6f6f6;
+}
+
+.small-title{
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.quote-text{
+    max-width: 850px;
+    margin: auto;
+
+    font-size: 38px;
+    line-height: 1.5;
+    font-weight: normal;
+
+    margin-bottom: 25px;
+}
+
+.quote-desc{
+    max-width: 650px;
+    margin: auto;
+
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ==========================
+   BRAND SECTION
+========================== */
+
+.brand-section{
+    text-align: center;
+    padding: 100px 70px;
+    background: white;
+}
+
+.brand-small{
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #999;
+    margin-bottom: 18px;
+}
+
+.brand-title{
+    font-size: 22px;
+    margin-bottom: 70px;
+    letter-spacing: 2px;
+}
+
+.brand-list{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.brand-item{
+    width: 140px;
+    text-align: center;
+}
+
+.brand-item img{
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 18px;
+}
+
+.brand-item p{
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+/* ==========================
+   FRIEND SECTION
+========================== */
+
+.friend-section{
+    text-align: center;
+    padding: 100px 20px 50px;
+    background: white;
+}
+
+
+.friend-title{
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+.friend-text{
+    color: #666;
+    max-width: 500px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* ==========================
+   GALLERY
+========================== */
+
+.gallery-section{
+    display: flex;
+    width: 100%;
+}
+
+/* Ảnh lớn bên trái */
+
+.gallery-left{
+    width: 50%;
+}
+
+.gallery-left img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+}
+
+/* Bên phải */
+
+.gallery-right{
+    width: 50%;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
+    gap: 0; /* không khoảng cách */
+}
+
+/* 6 ảnh nhỏ */
+
+.gallery-right img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+}
+/* ==========================
+   SOCIAL
+========================== */
+
+.social-section{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+
+    padding: 35px;
+    background: white;
+
+    font-size: 22px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+    background: black;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+
+    padding: 90px 100px;
+    flex-wrap: wrap;
+}
+
+.footer-column{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-column h4{
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.footer-column a{
+    color: #bbb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-column a:hover{
+    color: white;
+}
+
+.newsletter p{
+    color: #bbb;
+    margin-bottom: 20px;
+    max-width: 300px;
+    line-height: 1.7;
+}
+
+.newsletter-box{
+    display: flex;
+}
+
+.newsletter-box input{
+    padding: 14px;
+    border: none;
+    width: 230px;
+}
+
+.newsletter-box button{
+    background: white;
+    border: none;
+    padding: 0 25px;
+    cursor: pointer;
+}
+
+/* ==========================
+   COPYRIGHT
+========================== */
+
+.copyright{
+    background: black;
+    color: #999;
+
+    padding: 30px 50px;
+
+    border-top: 1px solid #222;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.back-to-top{
+    text-decoration: none;
+
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.back-to-top:hover{
+    color: #bbb;
+}
+.social-section{
+    display: flex;
+    justify-content: space-between; /* đẩy sát 2 bên */
+
+    align-items: center;
+
+    padding: 40px 20px;
+    background: white;
+}
+
+.social-icons{
+    display: flex;
+    gap: 35px;
+}
+
+.social-icons img{
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+/* ảnh trái phải */
+
+.side-img{
+    width: 180px; /* phóng to */
+
+    height: auto;
+    object-fit: contain;
+
+    transform: scale(1.15);
+}
